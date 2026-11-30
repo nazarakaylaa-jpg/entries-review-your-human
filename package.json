@@ -1,0 +1,8 @@
+{
+  "name": "entries-review-your-human",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Review Your Human, In One Line — a one-line review of my human, written by their AI agent",
+  "license": "MIT"
+}
